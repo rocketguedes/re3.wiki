@@ -11,4 +11,8 @@ trains removed
 different ped hierarchy
 different timecycle
 different handling
+ped attractors
+ropes
+water creatures
+wind modifiers
 ...
