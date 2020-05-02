@@ -16,3 +16,38 @@ ropes
 water creatures
 wind modifiers
 ...
+
+Proposal for evolution strategy:
+```
+phase 1 (III with VC improvements):
+  - put col files into cdimage
+  - implement col store
+  - modify path loader to generate detached paths from vanilla data
+  - implement new path system
+    - remove treadables &c.
+
+phase 2 (VC map with everything else III):
+  - create VC map cdimage (dff, txd, col)
+  - replace map files with VC ones (also zones)
+  - implement the slightly new file formats
+  - move map sectors (ifdef for LCS)
+  - remove train (ifdef for LCS)
+
+phase 3:
+  - redefine model indices (perhaps programmatically for testing III models)
+
+phase 4 (cars):
+  - replace car definitions with VC
+  - can skip bike lines for the moment
+  - handling.cfg
+
+phase 5 (peds):
+  - replace ped definitions with VC
+  - various data files too
+  - implement new node hierarchy
+  - remove separate head and hand code
+
+TODO:
+  audio?
+  particles? (probably not a huge issue)
+```
