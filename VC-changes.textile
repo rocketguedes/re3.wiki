@@ -49,6 +49,7 @@ phase 5 (peds):
   - remove separate head and hand code
 
 TODO:
-  audio?
-  particles? (probably not a huge issue)
+  audio
+  script
+  particles (probably not a huge issue)
 ```
