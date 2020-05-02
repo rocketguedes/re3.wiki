@@ -32,6 +32,7 @@ phase 2 (VC map with everything else III):
   - implement the slightly new file formats
   - move map sectors (ifdef for LCS)
   - remove train (ifdef for LCS)
+  - remove cullzones
 
 phase 3:
   - redefine model indices (perhaps programmatically for testing III models)
