@@ -24,6 +24,7 @@ phase 1 (III with VC improvements):
     - remove treadables &c.
   - ifdef BRIDGE (DONE)
   - ifdef TRAINS (DONE)
+  - remove cullzones
   - put col files into cdimage
   - implement col store
 
@@ -32,8 +33,6 @@ phase 2 (VC map with everything else III):
   - replace map files with VC ones (also zones)
   - implement the slightly new file formats
   - move map sectors (ifdef for LCS)
-  - remove train (ifdef for LCS)
-  - remove cullzones
 
 phase 3:
   - redefine model indices (perhaps remap in code for testing III models)
