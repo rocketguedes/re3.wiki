@@ -24,7 +24,7 @@ phase 1 (III with VC improvements):
     - remove treadables &c.
   - ifdef BRIDGE (DONE)
   - ifdef TRAINS (DONE)
-  - remove cullzones
+  - remove cullzones (DONE)
   - put col files into cdimage
   - implement col store
 
