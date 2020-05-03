@@ -22,8 +22,8 @@ Proposal for evolution strategy:
 phase 1 (III with VC improvements):
   - implement new path system (mostly DONE)
     - remove treadables &c.
-  - ifdef BRIDGE
-  - ifdef TRAINS
+  - ifdef BRIDGE (DONE)
+  - ifdef TRAINS (DONE)
   - put col files into cdimage
   - implement col store
 
