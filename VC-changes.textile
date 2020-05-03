@@ -20,11 +20,12 @@ wind modifiers
 Proposal for evolution strategy:
 ```
 phase 1 (III with VC improvements):
+  - implement new path system (mostly DONE)
+    - remove treadables &c.
+  - ifdef BRIDGE
+  - ifdef TRAINS
   - put col files into cdimage
   - implement col store
-  - modify path loader to generate detached paths from vanilla data
-  - implement new path system
-    - remove treadables &c.
 
 phase 2 (VC map with everything else III):
   - create VC map cdimage (dff, txd, col)
