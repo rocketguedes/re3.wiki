@@ -19,20 +19,20 @@ wind modifiers
 
 Proposal for evolution strategy:
 ```
-phase 1 (III with VC improvements):
-  - implement new path system (mostly DONE)
+phase 1 (III with VC improvements): (DONE)
+  - implement new path system (DONE)
     - remove treadables &c.
   - ifdef BRIDGE (DONE)
   - ifdef TRAINS (DONE)
   - remove cullzones (DONE)
-  - put col files into cdimage
-  - implement col store
+  - put col files into cdimage (DONE)
+  - implement col store (DONE)
 
-phase 2 (VC map with everything else III):
-  - create VC map cdimage (dff, txd, col)
-  - replace map files with VC ones (also zones)
-  - implement the slightly new file formats
-  - move map sectors (ifdef for LCS)
+phase 2 (VC map with everything else III): (DONE)
+  - create VC map cdimage (dff, txd, col) (DONE)
+  - replace map files with VC ones (also zones) (DONE)
+  - implement the slightly new file formats (DONE)
+  - move map sectors (ifdef for LCS) (DONE)
 
 phase 3:
   - redefine model indices (perhaps remap in code for testing III models)
