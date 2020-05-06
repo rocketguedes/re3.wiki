@@ -35,7 +35,7 @@ phase 2 (VC map with everything else III): (DONE)
   - move map sectors (ifdef for LCS) (DONE)
 
 phase 3:
-  - redefine model indices (perhaps remap in code for testing III models)
+  - redefine model indices (DONE)
 
 phase 4 (cars):
   - replace car definitions with VC
