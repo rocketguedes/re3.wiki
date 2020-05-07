@@ -37,10 +37,9 @@ phase 2 (VC map with everything else III): (DONE)
 phase 3:
   - redefine model indices (DONE)
 
-phase 4 (cars):
-  - replace car definitions with VC
-  - can skip bike lines for the moment
-  - handling.cfg
+phase 4 (cars): (DONE)
+  - replace car definitions with VC (DONE)
+  - handling.cfg (ignoring values, otherwise DONE)
 
 phase 5 (peds):
   - replace ped definitions with VC
