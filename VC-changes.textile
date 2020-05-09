@@ -42,9 +42,9 @@ phase 4 (cars): (DONE)
   - handling.cfg (ignoring values, otherwise DONE)
 
 phase 5 (peds):
-  - replace ped definitions with VC
-  - various data files too
-  - implement new node hierarchy
+  - replace ped definitions with VC (DONE)
+  - various data files too (DONE)
+  - implement new node hierarchy (DONE)
   - remove separate head and hand code
 
 TODO:
