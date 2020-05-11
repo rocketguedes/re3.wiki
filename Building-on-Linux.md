@@ -6,6 +6,7 @@ You need i386 libraries/headers of;
 - libmpg123-dev
 
 You may consider enabling ONE_THREAD_PER_CHANNEL on CdStreamPosix.cpp, if you use SSD/Flash memory.
+
 Struct sizes are different then on Windows, so don't enable validating struct sizes. Needlesly to say, your previous savegames will be incompatible.
 
 To be continued
