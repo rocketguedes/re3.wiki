@@ -1,3 +1,5 @@
+Tested on GCC 7.5.0.
+
 You need i386 libraries/headers of;
 - openal / libopenal-dev
 - GLEW / libglew-dev (i386 unavailable on apt after Ubuntu 19.10)
