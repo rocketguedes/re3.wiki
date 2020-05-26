@@ -23,7 +23,7 @@ default display menu has these:
 - resolution
 
 For trails we have several options
-- no effect (except special filters like blood and drunk)
+- no effect (except special filters like blood, sniper and drunk)
 - simple overlay (III only)
 - alternative timecycle colors (VC only)
 - original trails effect
