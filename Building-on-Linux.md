@@ -10,7 +10,6 @@ You need i386/amd64 libraries/headers of;
 Steps:
 - Make sure you completed the steps in **Preparing the environment for building** section of Readme.
 - Run `./premake5Linux --with-librw gmake2` on re3 directory.
-- _(At this point you can go back to Readme and read **Understanding the configurations** section if you want)_
 - `cd build`, run make (for example: `make config=debug_linux-x86-librw_gl3_glfw-oal`) Worth noted: here you choose build type (release/debug and x86/amd64). If you want you can change compilator with setting `CC` and `CXX`.
 - Copy the `elf` file from `bin/linux-x86-librw_gl3_glfw-oal/Debug` directory to your GTA3 directory, run and voila!
 
