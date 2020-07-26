@@ -8,3 +8,4 @@ Here is what would have to be done for the whole thing:
 - implement cleanup in CStreaming
 - implement CMemoryHeap (probably not strictly necessary)
 - probably a bunch of debugging stuff for sanity?
+- we currently assume `not _WIN32 == POSIX`, implement POSIX macros to differentiate it
