@@ -85,7 +85,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/peds/PedType.cpp
 	src/peds/PlayerPed.cpp
 	src/peds/Population.cpp
-	src/render/Console.cpp
 	src/render/Credits.cpp
 	src/render/Draw.cpp
 	src/render/Fluff.cpp
@@ -111,8 +110,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/rw/RwHelper.cpp
 	src/rw/TexRead.cpp
 	src/rw/TxdStore.cpp
-	src/save/Date.cpp
-	src/save/Date.h
 	src/save/GenericGameStorage.cpp
 	src/save/MemoryCard.cpp
 	src/save/PCSave.cpp
@@ -122,8 +119,7 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/skel/glfw/glfw.cpp
 	src/skel/skeleton.cpp
 	src/text/Messages.cpp
-	src/text/Pager.cpp
-	src/text/Text.cpp
+	-src/text/Text.cpp
 	-src/vehicles/Automobile.cpp
 	-src/vehicles/Bike.cpp
 	src/vehicles/CarGen.cpp
