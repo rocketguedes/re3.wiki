@@ -124,7 +124,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	-src/vehicles/Bike.cpp
 	src/vehicles/CarGen.cpp
 	src/vehicles/Cranes.cpp
-	src/vehicles/Transmission.cpp
 	src/weapons/BulletInfo.cpp
 	src/weapons/Explosion.cpp
 	src/weapons/ProjectileInfo.cpp
