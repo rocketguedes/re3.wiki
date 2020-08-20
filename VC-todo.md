@@ -65,10 +65,8 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/core/vu0Collision_1.s
 	src/core/vu0Collision_2.s
 	src/modelinfo/ModelInfo.cpp
-	src/objects/CutsceneObject.cpp
 	src/objects/Object.cpp
 	src/objects/ObjectData.cpp
-	src/objects/ParticleObject.cpp
 	src/objects/Projectile.cpp
 	src/peds/CivilianPed.cpp
 	src/peds/CopPed.cpp
@@ -97,7 +95,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/ParticleMgr.cpp
 	src/render/PlayerSkin.cpp
 	src/render/RenderBuffer.cpp
-	src/render/Shadows.cpp
 	src/render/SpecialFX.cpp
 	src/render/Sprite.cpp
 	src/render/Sprite2d.cpp
