@@ -114,8 +114,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/skel/skeleton.cpp
 	src/text/Messages.cpp
 	-src/text/Text.cpp
-	-src/vehicles/Automobile.cpp
-	-src/vehicles/Bike.cpp
 	src/vehicles/CarGen.cpp
 	src/vehicles/Cranes.cpp
 	src/weapons/BulletInfo.cpp
