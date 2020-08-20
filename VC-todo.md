@@ -104,7 +104,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/WaterCannon.cpp
 	src/render/WaterLevel.cpp
 	src/render/Weather.cpp
-	src/rw/ClumpRead.cpp
 	src/rw/Lights.cpp
 	src/rw/NodeName.cpp
 	src/rw/RwHelper.cpp
