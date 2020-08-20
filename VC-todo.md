@@ -60,9 +60,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/core/Zones.cpp
 	src/core/main.cpp
 	src/core/templates.h
-	src/core/vu0Collision.dsm
-	src/core/vu0Collision_1.s
-	src/core/vu0Collision_2.s
 	src/modelinfo/ModelInfo.cpp
 	src/objects/Object.cpp
 	src/objects/ObjectData.cpp
