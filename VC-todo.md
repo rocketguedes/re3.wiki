@@ -55,7 +55,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/core/User.cpp
 	-src/core/Wanted.cpp
 	src/core/World.cpp
-	src/core/ZoneCull.cpp
 	src/core/Zones.cpp
 	src/core/main.cpp
 	src/core/templates.h
