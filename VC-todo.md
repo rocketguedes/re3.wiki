@@ -94,7 +94,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/Sprite2d.cpp
 	src/render/WaterCannon.cpp
 	src/render/WaterLevel.cpp
-	src/render/Weather.cpp
 	src/save/GenericGameStorage.cpp
 	src/save/MemoryCard.cpp
 	src/save/PCSave.cpp
