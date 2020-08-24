@@ -48,14 +48,13 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/core/PlayerInfo.cpp
 	src/core/Pools.cpp
 	src/core/Radar.cpp
-	src/core/References.cpp
 	src/core/Stats.cpp
 	src/core/TempColModels.cpp
 	src/core/Timer.cpp
 	src/core/User.cpp
 	-src/core/Wanted.cpp
 	src/core/World.cpp
-	src/core/Zones.cpp
+	-src/core/Zones.cpp      only saving/loading, but we probably won't implement the original code
 	src/core/main.cpp
 	src/core/templates.h
 	src/modelinfo/ModelInfo.cpp
@@ -81,7 +80,7 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/Fluff.cpp
 	src/render/Glass.cpp
 	src/render/Hud.cpp
-	src/render/MBlur.cpp
+	src/render/MBlur.cpp            screen fx
 	src/render/Particle.cpp
 	src/render/ParticleMgr.cpp
 	src/render/PlayerSkin.cpp
