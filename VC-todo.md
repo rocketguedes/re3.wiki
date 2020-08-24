@@ -23,7 +23,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/control/PathFind.cpp
 	src/control/Phones.cpp
 	src/control/Pickups.cpp
-	src/control/Remote.cpp
 	src/control/Replay.cpp
 	src/control/Restart.cpp
 	src/control/SceneEdit.cpp
