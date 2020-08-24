@@ -86,8 +86,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/ParticleMgr.cpp
 	src/render/PlayerSkin.cpp
 	src/render/SpecialFX.cpp
-	src/render/Sprite.cpp
-	src/render/Sprite2d.cpp
 	src/render/WaterCannon.cpp
 	src/render/WaterLevel.cpp
 	src/save/GenericGameStorage.cpp
