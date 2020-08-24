@@ -78,17 +78,13 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/peds/PlayerPed.cpp
 	src/peds/Population.cpp
 	src/render/Credits.cpp
-	src/render/Draw.cpp
 	src/render/Fluff.cpp
-	src/render/Font.cpp
 	src/render/Glass.cpp
 	src/render/Hud.cpp
-	src/render/Lines.cpp
 	src/render/MBlur.cpp
 	src/render/Particle.cpp
 	src/render/ParticleMgr.cpp
 	src/render/PlayerSkin.cpp
-	src/render/RenderBuffer.cpp
 	src/render/SpecialFX.cpp
 	src/render/Sprite.cpp
 	src/render/Sprite2d.cpp
