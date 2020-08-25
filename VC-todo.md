@@ -2,7 +2,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 
 `-` means something like 'almost done, only trivial TODOs'
 
-	src/animation/CutsceneMgr.cpp
 	src/audio/AudioLogic.cpp
 	src/audio/AudioManager.cpp
 	src/audio/AudioScriptObject.cpp
