@@ -79,8 +79,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/Glass.cpp
 	src/render/Hud.cpp
 	src/render/MBlur.cpp            screen fx
-	src/render/Particle.cpp
-	src/render/ParticleMgr.cpp
 	src/render/SpecialFX.cpp
 	src/render/WaterCannon.cpp
 	src/render/WaterLevel.cpp
