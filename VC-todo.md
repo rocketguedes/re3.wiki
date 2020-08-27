@@ -100,6 +100,3 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/weapons/Explosion.cpp
 	src/weapons/ProjectileInfo.cpp
 	src/weapons/ShotInfo.cpp
-	src/weapons/Weapon.cpp
-	src/weapons/WeaponEffects.cpp
-	src/weapons/WeaponInfo.cpp
