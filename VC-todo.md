@@ -28,40 +28,36 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/control/SceneEdit.cpp
 	src/control/Script.cpp
 	src/control/TrafficLights.cpp
-	src/core/Accident.cpp
 	-src/core/AnimViewer.cpp
 	src/core/CdStream.cpp
 	src/core/CdStreamPosix.cpp
-	src/core/Clock.cpp
 	src/core/ControllerConfig.cpp
 	src/core/EventList.cpp
 	src/core/Fire.cpp
 	src/core/FrontEndControls.cpp
 	src/core/Frontend.cpp
 	src/core/Frontend_PS2.cpp
-	src/core/Game.cpp
+	-src/core/Game.cpp
 	src/core/General.h
 	src/core/IniFile.cpp
 	src/core/MenuScreens.cpp
 	src/core/Pad.cpp
-	src/core/PlayerInfo.cpp
 	src/core/Pools.cpp
 	src/core/Radar.cpp
 	src/core/Stats.cpp
 	src/core/TempColModels.cpp
 	src/core/Timer.cpp
 	src/core/User.cpp
-	-src/core/Wanted.cpp
 	src/core/World.cpp
 	-src/core/Zones.cpp      only saving/loading, but we probably won't implement the original code
-	src/core/main.cpp
+	-src/core/main.cpp
 	src/core/templates.h
 	src/modelinfo/ModelInfo.cpp
 	src/objects/Object.cpp
 	src/objects/ObjectData.cpp
 	src/objects/Projectile.cpp
 	src/peds/CivilianPed.cpp
-	src/peds/CopPed.cpp
+	-src/peds/CopPed.cpp
 	src/peds/EmergencyPed.cpp
 	src/peds/Gangs.cpp
 	src/peds/Ped.cpp
@@ -69,7 +65,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/peds/PedChat.cpp
 	src/peds/PedDebug.cpp
 	src/peds/PedIK.cpp
-	src/peds/PedPlacement.cpp
 	src/peds/PedRoutes.cpp
 	src/peds/PedStats.cpp
 	src/peds/PedType.cpp
