@@ -5,9 +5,7 @@ The following files are not confirmed to be done. Some may need no changes, some
 
 	src/audio/AudioLogic.cpp
 	src/audio/AudioManager.cpp
-	src/audio/AudioScriptObject.cpp
 	src/audio/DMAudio.cpp
-	src/audio/MusicManager.cpp
 	src/audio/PoliceRadio.cpp
 	src/audio/eax/eax-util.cpp
 	src/audio/oal/aldlist.cpp
