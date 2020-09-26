@@ -16,5 +16,3 @@ Steps:
 You can expect poor performance if you're not using Nvidia/AMD drivers. (At least it was in my case with my iGPU)
 
 Struct sizes are different then on Windows, so don't enable validating struct sizes. Needlesly to say, your previous savegames will be incompatible.
-
-*Not so important:* You may consider enabling ONE_THREAD_PER_CHANNEL on CdStreamPosix.cpp, if you use SSD/Flash memory.
