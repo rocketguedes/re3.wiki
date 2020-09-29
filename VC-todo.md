@@ -15,11 +15,10 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/audio/sampman_miles.cpp
 	src/audio/sampman_null.cpp
 	src/audio/sampman_oal.cpp
-	-src/control/GameLogic.cpp
+	- src/control/GameLogic.cpp
 	src/control/Garages.cpp
 	src/control/OnscreenTimer.cpp
 	src/control/PathFind.cpp
-	src/control/Phones.cpp
 	src/control/Pickups.cpp
 	src/control/Replay.cpp
 	src/control/Restart.cpp
@@ -27,22 +26,17 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/control/Script.cpp
 	src/control/TrafficLights.cpp
 	-src/core/AnimViewer.cpp
-	src/core/CdStream.cpp
-	src/core/CdStreamPosix.cpp
 	src/core/ControllerConfig.cpp
 	src/core/EventList.cpp
 	src/core/Fire.cpp
 	src/core/FrontEndControls.cpp
 	src/core/Frontend.cpp
 	src/core/Frontend_PS2.cpp
-	-src/core/Game.cpp
 	src/core/General.h
-	src/core/IniFile.cpp
-	src/core/MenuScreens.cpp
 	src/core/Pad.cpp
 	src/core/Pools.cpp
 	src/core/Radar.cpp
-	src/core/Stats.cpp
+	- src/core/Stats.cpp
 	src/core/TempColModels.cpp
 	src/core/Timer.cpp
 	src/core/User.cpp
@@ -50,25 +44,16 @@ The following files are not confirmed to be done. Some may need no changes, some
 	-src/core/Zones.cpp      only saving/loading, but we probably won't implement the original code
 	-src/core/main.cpp
 	src/core/templates.h
-	src/modelinfo/ModelInfo.cpp
 	src/objects/Object.cpp
 	src/objects/ObjectData.cpp
 	src/objects/Projectile.cpp
-	src/peds/CivilianPed.cpp
-	-src/peds/CopPed.cpp
 	src/peds/EmergencyPed.cpp
 	src/peds/Gangs.cpp
-	src/peds/Ped.cpp
-	src/peds/PedAttractor.cpp
-	src/peds/PedChat.cpp
 	src/peds/PedDebug.cpp
 	src/peds/PedIK.cpp
 	src/peds/PedRoutes.cpp
 	src/peds/PedStats.cpp
-	src/peds/PedType.cpp
 	src/peds/PlayerPed.cpp
-	src/peds/Population.cpp
-	src/render/Credits.cpp
 	src/render/Fluff.cpp
 	src/render/Glass.cpp
 	src/render/Hud.cpp
@@ -78,15 +63,13 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/WaterLevel.cpp
 	src/save/GenericGameStorage.cpp
 	src/save/MemoryCard.cpp
-	src/save/PCSave.cpp
 	src/skel/crossplatform.cpp
 	src/skel/events.cpp
 	src/skel/glfw
 	src/skel/glfw/glfw.cpp
 	src/skel/skeleton.cpp
 	src/text/Messages.cpp
-	-src/text/Text.cpp
-	src/vehicles/CarGen.cpp
+	- src/text/Text.cpp
 	src/vehicles/Cranes.cpp
 	src/weapons/BulletInfo.cpp
 	src/weapons/Explosion.cpp
