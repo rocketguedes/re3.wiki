@@ -26,7 +26,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/control/Script.cpp
 	src/control/TrafficLights.cpp
 	-src/core/AnimViewer.cpp
-	src/core/ControllerConfig.cpp
 	src/core/EventList.cpp
 	src/core/Fire.cpp
 	src/core/FrontEndControls.cpp
@@ -48,7 +47,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/objects/ObjectData.cpp
 	src/objects/Projectile.cpp
 	src/peds/EmergencyPed.cpp
-	src/peds/Gangs.cpp
 	src/peds/PedDebug.cpp
 	src/peds/PedIK.cpp
 	src/peds/PedRoutes.cpp
@@ -74,5 +72,4 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/weapons/BulletInfo.cpp
 	src/weapons/Explosion.cpp
 	src/weapons/ProjectileInfo.cpp
-	src/weapons/ShotInfo.cpp
 	src/???/WaterCreatures.cpp
