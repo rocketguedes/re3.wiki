@@ -60,12 +60,9 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/WaterLevel.cpp
 	src/save/GenericGameStorage.cpp
 	src/save/MemoryCard.cpp
-	src/skel/crossplatform.cpp
-	src/skel/glfw
 	src/skel/glfw/glfw.cpp
 	src/skel/skeleton.cpp
 	src/text/Messages.cpp
 	- src/text/Text.cpp       foreign language char tables left
 	src/vehicles/Cranes.cpp
-	src/weapons/Explosion.cpp
 	src/???/WaterCreatures.cpp
