@@ -26,13 +26,12 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/control/Script.cpp
 	src/control/TrafficLights.cpp
 	-src/core/AnimViewer.cpp
-	src/core/EventList.cpp
 	src/core/Fire.cpp
 	src/core/FrontEndControls.cpp
 	src/core/Frontend.cpp
 	src/core/Frontend_PS2.cpp
 	src/core/General.h
-	src/core/Pad.cpp
+	- src/core/Pad.cpp       Mobile/PS2 stuff left
 	src/core/Pools.cpp
 	src/core/Radar.cpp
 	- src/core/Stats.cpp
@@ -62,14 +61,11 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/save/GenericGameStorage.cpp
 	src/save/MemoryCard.cpp
 	src/skel/crossplatform.cpp
-	src/skel/events.cpp
 	src/skel/glfw
 	src/skel/glfw/glfw.cpp
 	src/skel/skeleton.cpp
 	src/text/Messages.cpp
-	- src/text/Text.cpp
+	- src/text/Text.cpp       foreign language char tables left
 	src/vehicles/Cranes.cpp
-	src/weapons/BulletInfo.cpp
 	src/weapons/Explosion.cpp
-	src/weapons/ProjectileInfo.cpp
 	src/???/WaterCreatures.cpp
