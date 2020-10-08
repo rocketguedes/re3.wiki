@@ -44,12 +44,10 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/core/templates.h
 	src/objects/Object.cpp
 	src/objects/ObjectData.cpp
-	src/objects/Projectile.cpp
 	src/peds/EmergencyPed.cpp
 	src/peds/PedDebug.cpp
 	src/peds/PedIK.cpp
 	src/peds/PedRoutes.cpp
-	src/peds/PedStats.cpp
 	src/peds/PlayerPed.cpp
 	src/render/Fluff.cpp
 	src/render/Glass.cpp
