@@ -30,7 +30,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/core/FrontEndControls.cpp
 	src/core/Frontend.cpp
 	src/core/Frontend_PS2.cpp
-	src/core/General.h
 	- src/core/Pad.cpp       Mobile/PS2 stuff left
 	src/core/Pools.cpp
 	src/core/Radar.cpp
@@ -47,7 +46,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/peds/EmergencyPed.cpp
 	src/peds/PedDebug.cpp
 	src/peds/PedIK.cpp
-	src/peds/PedRoutes.cpp
 	src/peds/PlayerPed.cpp
 	src/render/Fluff.cpp
 	src/render/Glass.cpp
