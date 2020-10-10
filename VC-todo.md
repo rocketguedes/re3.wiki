@@ -19,7 +19,7 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/control/Garages.cpp
 	src/control/PathFind.cpp
 	src/control/Pickups.cpp
-	src/control/Restart.cpp
+	src/control/Replay.cpp
 	src/control/SceneEdit.cpp
 	src/control/Script.cpp
 	src/control/TrafficLights.cpp
