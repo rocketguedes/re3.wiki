@@ -17,7 +17,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/audio/sampman_oal.cpp
 	- src/control/GameLogic.cpp
 	src/control/Garages.cpp
-	src/control/OnscreenTimer.cpp
 	src/control/PathFind.cpp
 	src/control/Pickups.cpp
 	src/control/Replay.cpp
@@ -26,7 +25,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/control/Script.cpp
 	src/control/TrafficLights.cpp
 	-src/core/AnimViewer.cpp
-	src/core/Fire.cpp
 	src/core/FrontEndControls.cpp
 	src/core/Frontend.cpp
 	src/core/Frontend_PS2.cpp
@@ -36,7 +34,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	- src/core/Stats.cpp
 	src/core/TempColModels.cpp
 	src/core/Timer.cpp
-	src/core/User.cpp
 	src/core/World.cpp
 	-src/core/Zones.cpp      only saving/loading, but we probably won't implement the original code
 	-src/core/main.cpp
@@ -49,7 +46,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/peds/PlayerPed.cpp
 	src/render/Fluff.cpp
 	src/render/Glass.cpp
-	src/render/Hud.cpp
 	src/render/MBlur.cpp            screen fx
 	src/render/SpecialFX.cpp
 	src/render/WaterCannon.cpp
