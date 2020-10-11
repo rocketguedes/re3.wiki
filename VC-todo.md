@@ -13,14 +13,9 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/audio/oal/oal_utils.cpp
 	src/audio/oal/stream.cpp
 	- src/audio/sampman_miles.cpp - except usertrack player changes, if there is any
-	- src/control/GameLogic.cpp
-	src/control/Garages.cpp
-	src/control/PathFind.cpp
 	src/control/Pickups.cpp
-	src/control/Replay.cpp
-	src/control/SceneEdit.cpp
+	- src/control/Replay.cpp
 	src/control/Script.cpp
-	src/control/TrafficLights.cpp
 	-src/core/AnimViewer.cpp
 	src/core/FrontEndControls.cpp
 	src/core/Frontend.cpp
