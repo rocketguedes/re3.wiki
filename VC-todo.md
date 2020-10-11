@@ -27,7 +27,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/core/TempColModels.cpp
 	src/core/Timer.cpp
 	src/core/World.cpp
-	-src/core/Zones.cpp      only saving/loading, but we probably won't implement the original code
 	-src/core/main.cpp
 	src/core/templates.h
 	src/objects/Object.cpp
@@ -46,6 +45,5 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/save/MemoryCard.cpp
 	src/skel/glfw/glfw.cpp
 	src/text/Messages.cpp
-	- src/text/Text.cpp       foreign language char tables left
 	src/vehicles/Cranes.cpp
 	src/???/WaterCreatures.cpp
