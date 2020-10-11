@@ -12,9 +12,7 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/audio/oal/channel.cpp
 	src/audio/oal/oal_utils.cpp
 	src/audio/oal/stream.cpp
-	src/audio/sampman_miles.cpp
-	src/audio/sampman_null.cpp
-	src/audio/sampman_oal.cpp
+	- src/audio/sampman_miles.cpp - usertrack player differences isn't checked
 	- src/control/GameLogic.cpp
 	src/control/Garages.cpp
 	src/control/PathFind.cpp
@@ -52,7 +50,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/save/GenericGameStorage.cpp
 	src/save/MemoryCard.cpp
 	src/skel/glfw/glfw.cpp
-	src/skel/skeleton.cpp
 	src/text/Messages.cpp
 	- src/text/Text.cpp       foreign language char tables left
 	src/vehicles/Cranes.cpp
