@@ -46,4 +46,3 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/skel/glfw/glfw.cpp
 	src/text/Messages.cpp
 	src/vehicles/Cranes.cpp
-	src/???/WaterCreatures.cpp
