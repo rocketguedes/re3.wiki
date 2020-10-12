@@ -12,7 +12,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/audio/oal/channel.cpp
 	src/audio/oal/oal_utils.cpp
 	src/audio/oal/stream.cpp
-	- src/audio/sampman_miles.cpp - except usertrack player changes, if there is any
 	src/control/Pickups.cpp
 	- src/control/Replay.cpp
 	src/control/Script.cpp
