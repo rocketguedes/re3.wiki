@@ -21,7 +21,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/core/Frontend_PS2.cpp
 	- src/core/Pad.cpp       Mobile/PS2 stuff left
 	src/core/Pools.cpp
-	src/core/Radar.cpp
 	- src/core/Stats.cpp
 	src/core/TempColModels.cpp
 	src/core/Timer.cpp
@@ -32,13 +31,11 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/objects/ObjectData.cpp
 	src/peds/EmergencyPed.cpp
 	src/peds/PedDebug.cpp
-	src/peds/PedIK.cpp
 	src/peds/PlayerPed.cpp
 	src/render/Fluff.cpp
 	src/render/Glass.cpp
 	src/render/MBlur.cpp            screen fx
 	src/render/SpecialFX.cpp
-	src/render/WaterCannon.cpp
 	src/render/WaterLevel.cpp
 	src/save/GenericGameStorage.cpp
 	src/save/MemoryCard.cpp
