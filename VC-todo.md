@@ -20,7 +20,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/core/Frontend.cpp
 	src/core/Frontend_PS2.cpp
 	- src/core/Pad.cpp       Mobile/PS2 stuff left
-	src/core/Pools.cpp
 	- src/core/Stats.cpp
 	src/core/TempColModels.cpp
 	src/core/Timer.cpp
@@ -37,6 +36,5 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/MBlur.cpp            screen fx
 	src/render/SpecialFX.cpp
 	src/render/WaterLevel.cpp
-	src/save/GenericGameStorage.cpp
 	src/save/MemoryCard.cpp
 	src/text/Messages.cpp
