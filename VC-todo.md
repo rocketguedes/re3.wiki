@@ -41,4 +41,3 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/save/MemoryCard.cpp
 	src/skel/glfw/glfw.cpp
 	src/text/Messages.cpp
-	src/vehicles/Cranes.cpp
