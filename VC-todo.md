@@ -39,5 +39,4 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/WaterLevel.cpp
 	src/save/GenericGameStorage.cpp
 	src/save/MemoryCard.cpp
-	src/skel/glfw/glfw.cpp
 	src/text/Messages.cpp
