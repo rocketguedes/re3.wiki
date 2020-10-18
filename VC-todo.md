@@ -12,7 +12,7 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/audio/oal/channel.cpp
 	src/audio/oal/oal_utils.cpp
 	src/audio/oal/stream.cpp
-	src/control/Pickups.cpp
+	- src/control/Pickups.cpp
 	- src/control/Replay.cpp
 	src/control/Script.cpp
 	-src/core/AnimViewer.cpp
@@ -32,9 +32,7 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/peds/PedDebug.cpp
 	src/peds/PlayerPed.cpp
 	src/render/Fluff.cpp
-	src/render/Glass.cpp
 	src/render/MBlur.cpp            screen fx
-	src/render/SpecialFX.cpp
 	src/render/WaterLevel.cpp
 	src/save/MemoryCard.cpp
 	src/text/Messages.cpp
