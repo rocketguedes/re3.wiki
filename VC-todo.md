@@ -8,10 +8,8 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/audio/DMAudio.cpp
 	src/audio/PoliceRadio.cpp
 	src/audio/eax/eax-util.cpp
-	src/audio/oal/aldlist.cpp
 	src/audio/oal/channel.cpp
 	src/audio/oal/oal_utils.cpp
-	src/audio/oal/stream.cpp
 	- src/control/Pickups.cpp
 	- src/control/Replay.cpp
 	src/control/Script.cpp
@@ -35,4 +33,3 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/MBlur.cpp            screen fx
 	src/render/WaterLevel.cpp
 	src/save/MemoryCard.cpp
-	src/text/Messages.cpp
