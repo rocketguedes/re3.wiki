@@ -19,7 +19,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/core/Frontend_PS2.cpp
 	- src/core/Pad.cpp       Mobile/PS2 stuff left
 	- src/core/Stats.cpp
-	src/core/TempColModels.cpp
 	src/core/Timer.cpp
 	src/core/World.cpp
 	-src/core/main.cpp
