@@ -13,10 +13,8 @@ The following files are not confirmed to be done. Some may need no changes, some
 	- src/control/Pickups.cpp
 	- src/control/Replay.cpp
 	src/control/Script.cpp
-	-src/core/AnimViewer.cpp
-	src/core/FrontEndControls.cpp
+	- src/core/AnimViewer.cpp
 	src/core/Frontend.cpp
-	src/core/Frontend_PS2.cpp
 	- src/core/Stats.cpp
 	src/core/World.cpp
 	src/core/templates.h
@@ -27,5 +25,9 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/MBlur.cpp            screen fx
 	src/render/WaterLevel.cpp
 	src/save/MemoryCard.cpp
-	- src/core/Pad.cpp       Mobile/PS2 stuff left
-	- src/core/main.cpp       Mobile/PS2 stuff left
+
+PS2/Mobile stuff
+	src/core/Pad.cpp
+	src/core/main.cpp
+	src/core/Frontend_PS2.cpp
+	src/core/FrontEndControls.cpp
