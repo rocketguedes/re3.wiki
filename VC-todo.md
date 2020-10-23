@@ -17,11 +17,8 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/core/FrontEndControls.cpp
 	src/core/Frontend.cpp
 	src/core/Frontend_PS2.cpp
-	- src/core/Pad.cpp       Mobile/PS2 stuff left
 	- src/core/Stats.cpp
-	src/core/Timer.cpp
 	src/core/World.cpp
-	-src/core/main.cpp
 	src/core/templates.h
 	src/objects/Object.cpp
 	src/objects/ObjectData.cpp
@@ -30,3 +27,5 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/render/MBlur.cpp            screen fx
 	src/render/WaterLevel.cpp
 	src/save/MemoryCard.cpp
+	- src/core/Pad.cpp       Mobile/PS2 stuff left
+	- src/core/main.cpp       Mobile/PS2 stuff left
