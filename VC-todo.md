@@ -11,7 +11,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	- src/core/AnimViewer.cpp
 	src/core/Frontend.cpp
 	- src/core/Stats.cpp
-	src/core/World.cpp
 	src/core/templates.h
 	src/objects/Object.cpp
 	src/peds/PlayerPed.cpp
