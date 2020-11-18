@@ -6,3 +6,4 @@
 * runtime switching d3d9 <-> openGL
 # Audio
 * runtime switching mss <-> openAL
+* decoding in separate thread
