@@ -3,7 +3,7 @@
 * runtime arguments
 # Gameplay
 # Graphics
-* runtime switching d3d9 <-> openGL
+* runtime switching d3d9 <-> openGL (aap: very unlikely to happen)
 * interpolation
 # Audio
 * runtime switching mss <-> openAL
