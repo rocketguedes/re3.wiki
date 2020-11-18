@@ -1,8 +1,8 @@
 # General
 * config file
 * runtime arguments
-#Gameplay
-#Graphics
+# Gameplay
+# Graphics
 * runtime switching d3d9 <-> openGL
 # Audio
 * runtime switching mss <-> openAL
