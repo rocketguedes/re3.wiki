@@ -7,12 +7,13 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/audio/AudioManager.cpp
 	- src/audio/PoliceRadio.cpp
 	src/audio/oal/channel.cpp
-	- src/control/Darkel.cpp
 	- src/core/AnimViewer.cpp
 	src/core/Frontend.cpp
 	- src/core/Stats.cpp
 	src/core/templates.h
 	src/objects/Object.cpp
+	- src/peds/Ped.cpp
+	- src/peds/PedFight.cpp
 	src/peds/PlayerPed.cpp
 	src/render/MBlur.cpp            screen fx
 
