@@ -8,13 +8,9 @@ The following files are not confirmed to be done. Some may need no changes, some
 	- src/audio/PoliceRadio.cpp
 	src/audio/oal/channel.cpp
 	- src/core/AnimViewer.cpp
-	src/core/Frontend.cpp
-	- src/core/Stats.cpp
+	- src/core/Frontend.cpp		just needs some cleanup
 	src/core/templates.h
 	src/objects/Object.cpp
-	- src/peds/Ped.cpp
-	- src/peds/PedFight.cpp
-	src/peds/PlayerPed.cpp
 	src/render/MBlur.cpp            screen fx
 
 PS2/Mobile stuff
