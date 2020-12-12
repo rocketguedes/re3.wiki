@@ -8,7 +8,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	- src/audio/PoliceRadio.cpp
 	src/audio/oal/channel.cpp
 	src/core/templates.h
-	src/objects/Object.cpp
 	src/render/MBlur.cpp            screen fx
 
 PS2/Mobile stuff
