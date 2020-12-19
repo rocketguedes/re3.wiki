@@ -7,7 +7,6 @@ The following files are not confirmed to be done. Some may need no changes, some
 	src/audio/AudioManager.cpp
 	- src/audio/PoliceRadio.cpp
 	src/audio/oal/channel.cpp
-	src/core/templates.h
 
 PS2/Mobile stuff
 
