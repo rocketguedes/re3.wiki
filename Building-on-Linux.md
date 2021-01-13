@@ -4,7 +4,7 @@ You need libraries and headers of;
 - openal / libopenal-dev
 - GLEW / libglew-dev (i386 unavailable on apt after Ubuntu 19.10)
 - glfw / libglfw3-dev (min. 3.3 is required, i386 unavailable on apt after Ubuntu 19.10)
-- libsndfile1-dev (*Caution:* install this before libmpg123-dev)
+- libsndfile1-dev (*Caution:* install this before libmpg123-dev, optional)
 - libmpg123-dev
 
 and compilers set up, i.e. for Ubuntu you should install `build-essential`.
