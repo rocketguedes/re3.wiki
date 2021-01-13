@@ -4,7 +4,7 @@ This wiki page shows how to build re3 on FreeBSD on a amd64/x86_64 system. Teste
 
    `$ pkg install git premake5 gmake glfw glew openal-soft mpg123 libsndfile libsysinfo`
 
-   Disclaimer: you need to get premake5, there are also other premake versions available, only premake5 is supported. You will also need GNU make and not the built-in BSD make.
+   Disclaimer: you need to get premake5, there are also other premake versions available, only premake5 is supported. You will also need GNU make and not the built-in BSD make. (Library libsndfile is optional.)
 
 * Run `$ git clone --recursive https://github.com/GTAmodding/re3.git` to clone the project to your PC
 
