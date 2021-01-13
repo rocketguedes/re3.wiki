@@ -8,3 +8,7 @@
 # Audio
 * runtime switching mss <-> openAL
 * decoding in separate thread
+# Frontend
+* mipmaps
+* anisotropic filtering
+* alternative timecycle colors (VC only)
