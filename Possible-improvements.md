@@ -11,4 +11,3 @@
 # Frontend
 * mipmaps
 * anisotropic filtering
-* alternative timecycle colors (VC only)
