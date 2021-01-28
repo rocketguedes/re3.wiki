@@ -1,6 +1,6 @@
 # General
-* config file
 * runtime arguments
+* PS3 port maybe?
 # Gameplay
 # Graphics
 * runtime switching d3d9 <-> openGL (aap: very unlikely to happen)
