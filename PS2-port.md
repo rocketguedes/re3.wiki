@@ -1,4 +1,4 @@
-A PS2 may be a bit pointless but also really cool.
+A PS2 port may be a bit pointless but also really cool.
 Here is what would have to be done for the whole thing:
 
 - reverse and use custom IOP modules. cdstream.irx, musicstr.irx, sampman.irx
