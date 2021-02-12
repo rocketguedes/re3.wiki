@@ -14,10 +14,19 @@ and compilers set up, i.e. for Ubuntu you should install `build-essential`.
 * Run `$ git clone --recursive https://github.com/GTAmodding/re3.git` to clone the project to your PC
 
 * Enter the newly created `re3` directory;
-   * If you're on x86/x86_64, run `$ premake5Linux --with-librw gmake2`.
+   * If you're on x86/x86_64, run `$ ./premake5Linux --with-librw gmake2`.
    * If you're on i.e. arm/arm64, you need to build your own premake5 from source. Then you can proceed to running premake5 with `--with-librw gmake2` arguments.
 
-* Enter the ``build`` directory and run ``$ make help`` to see a help message with supported build configurations and architectures.
+* Enter the ``build`` directory and run ``$ make help`` to see a help message with supported build configurations and architectures. As of now, refer to one of the available configurations:
+  - ``debug_linux-x86-librw_gl3_glfw-oal``
+  - ``debug_linux-amd64-librw_gl3_glfw-oal``
+  - ``debug_linux-arm-librw_gl3_glfw-oal``
+  - ``debug_linux-arm64-librw_gl3_glfw-oal``
+  - ``release_linux-x86-librw_gl3_glfw-oal``
+  - ``release_linux-amd64-librw_gl3_glfw-oal``
+  - ``release_linux-arm-librw_gl3_glfw-oal``
+  - ``release_linux-arm64-librw_gl3_glfw-oal``
+
 
 * Compile librw and re3 by running ``$ make config=(your configuration goes here)``. If you want you can change compiler with setting `CC` and `CXX`.
 
