@@ -19,9 +19,9 @@ Debug menu provides a series of in-game settings that can be toggled by the user
 
 ### Features
 
-* [modloader](https://github.com/thelink2012/re3/commits/re3-modloader) by `@thelink2012` - load mods assets (e.g. .dff) from a folder without replacing the original game files
+* [modloader](https://github.com/thelink2012/re3/commits/re3-modloader) by `@thelink2012` - load mods assets (e.g. textures) from a folder without replacing the original game files
 
 ### Guides
 
-* [reVC: Graphical Settings](https://hackmd.io/fd3AO6WERxawedSooMvvmg) by `@IlDucci` - comparison with images showcasing 
+* [reVC: Graphical Settings](https://hackmd.io/fd3AO6WERxawedSooMvvmg) by `@IlDucci` - comparison with images showcasing the differences of each graphics setting
 * [reVC/3: Files Required to Play](https://hackmd.io/fIKsJ4BaSoWV3sEF2lgQhg) by `@IlDucci` - which files do you need in each version of the game (e.g XBOX or PS2) in order to play `re3/VC`
