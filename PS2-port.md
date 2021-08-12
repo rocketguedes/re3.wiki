@@ -11,3 +11,10 @@ Here is what would have to be done for the whole thing:
 - VU0 code for some math functions
 - probably a bunch of debugging stuff for sanity?
 - we currently assume `not _WIN32 == POSIX`, implement POSIX macros to differentiate it
+
+Check https://github.com/GTAmodding/rwtest for some stuff
+- uses RW 3.1
+- cdstream implemented and working
+- skyfs uses cdstream
+- CFileMgr done (uses skyfs)
+- simple pad handling. proper CPad should be trivial
