@@ -1,6 +1,6 @@
 ### Introduction
 
-This page contains common problems our user face when they attempt to run `reGTA`
+This page contains common problems our users face when they attempt to run `reGTA`
 
 1. Assertion Failed `pMC != nil`
 
